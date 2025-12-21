@@ -580,143 +580,7 @@ class _DashboardPageState extends State<DashboardPage> {
                                                               .dashboardmodel
                                                               .markatt ==
                                                           false) {
-                                                        // Get.dialog(Container(
-                                                        //   width: MediaQuery.of(
-                                                        //           context)
-                                                        //       .size
-                                                        //       .width,
-                                                        //   decoration:
-                                                        //       BoxDecoration(
-                                                        //           color: Colors
-                                                        //               .white),
-                                                        //   child: Stack(
-                                                        //     children: [
-                                                        //       Positioned.fill(
-                                                        //         child: Obx(() => locationController
-                                                        //                 .isLoading
-                                                        //                 .value
-                                                        //             ? Center(
-                                                        //                 child:
-                                                        //                     CircularProgressIndicator())
-                                                        //             : GoogleMap(
-                                                        //                 initialCameraPosition:
-                                                        //                     CameraPosition(
-                                                        //                   target:
-                                                        //                       initialTarget,
-                                                        //                   zoom:
-                                                        //                       15,
-                                                        //                 ),
-                                                        //                 markers:
-                                                        //                     locationController.markers,
-                                                        //                 polygons:
-                                                        //                     locationController.polygons,
-                                                        //               )),
-                                                        //       ),
-                                                        //       Positioned(
-                                                        //           bottom: 20.h,
-                                                        //           left: 20.w,
-                                                        //           right: 20.w,
-                                                        //           child:
-                                                        //               GestureDetector(
-                                                        //             onTap: locationController
-                                                        //                     .isHome
-                                                        //                     .value
-                                                        //                 ? () async {
-                                                        //                     try {
-                                                        //                       await attendencecontroller.GetMarkAttendence().then((_) {
-                                                        //                         // After marking attendance, update the screen
-                                                        //                         setState(() {}); // Refresh the widget after marking attendance
-                                                        //                       });
-                                                        //                       ;
-                                                        //                       Get.snackbar(
-                                                        //                         "Success",
-                                                        //                         "Attendance marked successfully!",
-                                                        //                         backgroundColor: Colors.green,
-                                                        //                         colorText: Colors.white,
-                                                        //                         snackPosition: SnackPosition.top,
-                                                        //                         margin: EdgeInsets.all(10.w),
-                                                        //                         borderRadius: 8,
-                                                        //                       );
-                                                        //                       Get.back(); // Close the dialog
-                                                        //                       Get.backLegacy();
-                                                        //                     } catch (e) {
-                                                        //                       Get.snackbar(
-                                                        //                         "Error",
-                                                        //                         "Failed to mark attendance: $e",
-                                                        //                         backgroundColor: Colors.red,
-                                                        //                         colorText: Colors.white,
-                                                        //                         snackPosition: SnackPosition.top,
-                                                        //                         margin: EdgeInsets.all(10.w),
-                                                        //                         borderRadius: 8,
-                                                        //                       );
-                                                        //                       Get.close();
-                                                        //                       Get.back(); // Close the dialog
-                                                        //                       Get.backLegacy();
-                                                        //                     }
-                                                        //                   }
-                                                        //                 : () {
-                                                        //                     Get.snackbar(
-                                                        //                       "Denied",
-                                                        //                       "You must be inside the office area to check in.",
-                                                        //                       backgroundColor: Colors.red,
-                                                        //                       colorText: Colors.white,
-                                                        //                       snackPosition: SnackPosition.top,
-                                                        //                       margin: EdgeInsets.all(10.w),
-                                                        //                       borderRadius: 8,
-                                                        //                     );
-                                                        //                     Get.back(); // Close the dialog
-                                                        //                   },
-                                                        //             child:
-                                                        //                 Container(
-                                                        //               height:
-                                                        //                   150.h,
-                                                        //               width:
-                                                        //                   150.w,
-                                                        //               decoration:
-                                                        //                   BoxDecoration(
-                                                        //                 color: locationController.isHome.value
-                                                        //                     ? Palette.Kmain
-                                                        //                     : Colors.grey,
-                                                        //                 shape: BoxShape
-                                                        //                     .circle,
-                                                        //                 boxShadow: [
-                                                        //                   BoxShadow(
-                                                        //                     color:
-                                                        //                         Palette.Kmain,
-                                                        //                     blurRadius:
-                                                        //                         10,
-                                                        //                     spreadRadius:
-                                                        //                         3,
-                                                        //                   ),
-                                                        //                 ],
-                                                        //               ),
-                                                        //               child:
-                                                        //                   Column(
-                                                        //                 mainAxisAlignment:
-                                                        //                     MainAxisAlignment.center,
-                                                        //                 children: [
-                                                        //                   Icon(
-                                                        //                       Icons.fingerprint,
-                                                        //                       size: 50.sp,
-                                                        //                       color: Colors.white),
-                                                        //                   SizedBox(
-                                                        //                       height: 8.h),
-                                                        //                   Text(
-                                                        //                     "CHECK IN",
-                                                        //                     style:
-                                                        //                         TextStyle(
-                                                        //                       fontSize: 16.sp,
-                                                        //                       fontWeight: FontWeight.bold,
-                                                        //                       color: Colors.white,
-                                                        //                     ),
-                                                        //                   ),
-                                                        //                 ],
-                                                        //               ),
-                                                        //             ),
-                                                        //           ))
-                                                        //     ],
-                                                        //   ),
-                                                        // ));
+                                                       
                                                         attendencecontroller
                                                                 .GetMarkAttendence()
                                                             .then((_) {
@@ -724,18 +588,7 @@ class _DashboardPageState extends State<DashboardPage> {
                                                           setState(
                                                               () {}); // Refresh the widget after marking attendance
                                                         });
-                                                      } else {
-                                                        Get.snackbar(
-                                                          "Attendance",
-                                                          "Already marked attendance!",
-                                                          snackPosition:
-                                                              SnackPosition.top,
-                                                          backgroundColor:
-                                                              Colors.red,
-                                                          colorText:
-                                                              Colors.white,
-                                                        );
-                                                      }
+                                                      } 
                                                     },
                                                     child: Container(
                                                       padding:
@@ -772,7 +625,7 @@ class _DashboardPageState extends State<DashboardPage> {
                                                     ),
                                                   );
                                                 } else {
-                                                  // If attendance is already marked, show "Clock Out" and the logout dialog
+                                                  // If attendance is already marked, show "" and the logout dialog
                                                   return GestureDetector(
                                                     onTap: () {
                                                       // Show the logout confirmation dialog
